@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agencia de Autos Asiáticos</title>
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+<body>
+    
+
+    <!-- Encabezado -->
+    <header class="Titulo">
+        <p>Página creada en mi curso de IDAI</p>
+    </header>
+
+    <hr class="grosor">
+
+    <!--tp-->
+    <section class="TP">
+        <h1>Agencia de Autos Asiáticos</h1>
+    </section>
+
+    <hr class="grosor">
+
+    <!-- Video y mpa-->
+    <table>
+        <thead> 
+            <tr>
+                <th>
+                    <iframe width="280" height="157.5" 
+                    src="IMG/Video Para Redes Concesionario Audi.mp4"frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" ></iframe>
+                </th>
+
+                <th class="marquee">
+                    <div class="marquee-texto">
+                      Autos personales, deportivos y de lujo, SUVs y Minivans, Pickups y Comerciales, Híbridos. <h1 class="mejores">¡Los mejores precios del mercado asiático!</h1>
+                    </div>
+                </th>
+
+                <th>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d230110.65046025664!2d-100.59425354003908!3d25.68856292610355!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x866295edae719d1f%3A0x9bc23b8610f94f50!2sUniversidad%20del%20Norte!5e0!3m2!1ses-419!2smx!4v1763509196894!5m2!1ses-419!2smx" width="300" height="225" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </th>
+            </tr>
+        </thead>
+    </table>
+
+    
+   
+
+    <br>
+    <!--tabla-->
+
+    <table>
+        <tbody>
+            <tr>
+                <td>
+                <img src="IMG/logohonda.png" alt="Logo HONDA">
+                <img src="IMG/autohonda.png" alt="Auto HONDA">
+                </td>
+
+                <td>
+                <img src="IMG/logonissan.png" alt="Logo NISSAN">
+                <img src="IMG/autonissan.png" alt="Auto NISSAN">
+                </td>
+            </tr>
+                
+            <tr>
+                <td>
+                <img src="IMG/logotoyota.png" alt="Logo TOYOTA">
+                <img src="IMG/autotoyota.png" alt="Auto TOYOTA">
+                </td>
+
+                <td>
+                <img src="IMG/logomazda.png" alt="Logo MAZADA">
+                <img src="IMG/automazda.png" alt="Auto MAZDA">
+                </td>                
+            </tr>    
+
+            <tr>
+                <td>
+                <img src="IMG/logohyundai.png" alt="">
+                <img src="IMG/autohiunday.png" alt="">
+                </td>
+
+                <td>
+                    <img src="IMG/logokia.png" alt="">
+                    <img src="IMG/autokia.png" alt="">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <img src="IMG/logomitsubishi.png" alt="Logo MITSUBISHI">
+                    <img src="IMG/automitsubishi.png" alt="auto MITSUBISHI">
+                </td>
+
+                <td>
+                    <img src="IMG/logosuzuki.png" alt="logo SUSUKI">
+                    <img src="IMG/autosuzuki.png" alt="Auto SUSUKI">
+                </td></tr>
+            
+        </tbody>
+    </table>
+
+    <!--JS-->
+
+
+
+<form id="cotizarVehiculo">
+            <h2>Cotización de vehículos</h2>
+    <label>Nombre completo:</label><br>
+    <input type="text" name="nombre"><br><br>
+
+    <label>Correo electrónico:</label><br>
+    <input type="text" name="correo"><br><br>
+
+    <label>Tipo de financiamiento:</label><br>
+    <input type="radio" name="financiamiento" value="contado"> Contado
+    <input type="radio" name="financiamiento" value="credito"> Crédito
+    <br><br>
+
+    <label>Selecciona la marca:</label><br>
+    <select name="marca">
+        <option value="">Selecciona...</option>
+        <option value="HONDA">HONDA</option>
+        <option value="NISSAN">NISSAN</option>
+        <option value="TOYOTA">TOYOTA</option>
+        <option value="MAZDA">MAZDA</option>
+        <option value="HYUNDAI">HYUNDAI</option>
+        <option value="KIA">KIA</option>
+        <option value="MITSUBISHI">MITSUBISHI</option>
+        <option value="SUZUKI">SUZUKI</option>
+    </select>
+    <br><br>
+
+    <label>Extras:</label><br>
+    <input type="checkbox" name="aire"> Aire acondicionado<br>
+    <input type="checkbox" name="gps"> GPS<br>
+    <input type="checkbox" name="seguro"> Incluir seguro<br>
+    <input type="checkbox" name="quemacocos"> Quemacocos<br>
+    <input type="checkbox" name="camaraTrasera"> Cámara trasera<br>
+    <input type="checkbox" name="camaraFrontal"> Cámara frontal<br><br>
+
+    <button type="button" onclick="Calcular()">Generar cotización</button>
+
+</form>
+
+<div id="resultado">
+    
+</div>
+
+<script src="script.js"></script>
+
+
+</body>
